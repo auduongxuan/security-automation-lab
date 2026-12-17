@@ -1,0 +1,12 @@
+# Terraform working dirs and state (state can contain secrets)
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Variable files (may hold subscription IDs) and saved plans
+*.tfvars
+*.tfvars.json
+*.tfplan
+tfplan
